@@ -28,7 +28,7 @@ def file_organizer():
             # create the folder if it does not exist before
         
             print(f'[+] Making (folder_name) folder')
-            os.mkdir(os.path.join(path, folder_name, basename))
+            os.mkdir(os.path.join(path, folder_name))
         for file in files:
         
             # for each file in that extension, move it to the corresponding folder
